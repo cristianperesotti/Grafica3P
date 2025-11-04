@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gráfica Corporativa - Tienda</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand small">
+        <div class="logo" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1" y="1" width="22" height="22" rx="3" stroke="#0B61D0" stroke-width="1.5" fill="#FFFFFF"/>
+            <path d="M4 16 L10 8 L14 14 L20 6" stroke="#0B61D0" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="company-name">Imprenta Azul</h1>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="blog.html">Blog</a>
+        <a href="tienda.html">Tienda</a>
+        <button id="cart-btn-3" class="cart-btn">Carrito (<span id="cart-count-3">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="shop">
+      <h2>Tienda</h2>
+      <p>Productos disponibles: carteles en stock, insumos y accesorios.</p>
+
+      <div id="products" class="products-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Imprenta Azul</strong>
+        <p>Av. Ejemplo 123, Córdoba, Argentina</p>
+      </div>
+      <div class="footer-right">
+        <p>© <span id="year3"></span> Imprenta Azul. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="cart-modal-3" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" id="close-cart-3">×</button>
+      <h3>Carrito</h3>
+      <div id="cart-items-3"></div>
+      <div class="cart-total">Total: $<span id="cart-total-3">0</span></div>
+      <div class="cart-actions">
+        <button id="clear-cart-3">Vaciar carrito</button>
+        <button id="checkout-3">Finalizar compra</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>

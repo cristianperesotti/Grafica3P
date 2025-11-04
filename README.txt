@@ -1,0 +1,1 @@
+Proyecto: Sitio institucional 'Imprenta Azul' - 3 páginas (Inicio, Blog, Tienda) con carrito funcional. Entregados como HTML/CSS/JS puros. Modifica imágenes y textos según necesites.

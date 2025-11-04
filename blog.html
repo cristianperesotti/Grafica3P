@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gráfica Corporativa - Blog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand small">
+        <div class="logo" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1" y="1" width="22" height="22" rx="3" stroke="#0B61D0" stroke-width="1.5" fill="#FFFFFF"/>
+            <path d="M4 16 L10 8 L14 14 L20 6" stroke="#0B61D0" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="company-name">Imprenta Azul</h1>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="blog.html">Blog</a>
+        <a href="tienda.html">Tienda</a>
+        <button id="cart-btn-2" class="cart-btn">Carrito (<span id="cart-count-2">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="posts">
+      <h2>Blog</h2>
+      <p>Artículos y guías sobre técnicas de impresión, selección de materiales y casos de estudio.</p>
+
+      <article class="post">
+        <h3>Cómo elegir el papel ideal para tu folleto</h3>
+        <p class="meta">Publicado: 10 de marzo de 2025</p>
+        <p>En este post explicamos los distintos tipos de papel, gramajes y acabados según el uso del folleto.</p>
+        <a class="read-more" href="#">Leer más →</a>
+      </article>
+
+      <article class="post">
+        <h3>Tintas y perfiles de color: consejos prácticos</h3>
+        <p class="meta">Publicado: 5 de febrero de 2025</p>
+        <p>Breve guía para entender perfiles CMYK, gestión de color y pruebas de impresión.</p>
+        <a class="read-more" href="#">Leer más →</a>
+      </article>
+
+      <article class="post">
+        <h3>Montaje y troquelado: casos de éxito</h3>
+        <p class="meta">Publicado: 20 de enero de 2025</p>
+        <p>Revisión de proyectos con troquelado y acabados especiales, y sus desafíos de producción.</p>
+        <a class="read-more" href="#">Leer más →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Imprenta Azul</strong>
+        <p>Av. Ejemplo 123, Córdoba, Argentina</p>
+      </div>
+      <div class="footer-right">
+        <p>© <span id="year2"></span> Imprenta Azul. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="cart-modal-2" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" id="close-cart-2">×</button>
+      <h3>Carrito</h3>
+      <div id="cart-items-2"></div>
+      <div class="cart-total">Total: $<span id="cart-total-2">0</span></div>
+      <div class="cart-actions">
+        <button id="clear-cart-2">Vaciar carrito</button>
+        <button id="checkout-2">Finalizar compra</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>

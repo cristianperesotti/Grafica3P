@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gráfica Corporativa - Inicio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <!-- Simple SVG logo -->
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1" y="1" width="22" height="22" rx="3" stroke="#0B61D0" stroke-width="1.5" fill="#FFFFFF"/>
+            <path d="M4 16 L10 8 L14 14 L20 6" stroke="#0B61D0" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="company-name">Imprenta Azul</h1>
+          <p class="tagline">Calidad en impresión y soluciones gráficas</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="blog.html">Blog</a>
+        <a href="tienda.html">Tienda</a>
+        <button id="cart-btn" class="cart-btn">Carrito (<span id="cart-count">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Bienvenidos a Imprenta Azul</h2>
+      <p>Somos una imprenta con trayectoria, especializadas en cartelería, packaging y material promocional. Combinamos tecnología y artesanía para entregar trabajos con excelencia.</p>
+    </section>
+
+    <section class="about">
+      <h3>Nuestra historia</h3>
+      <p>Desde 1998 hemos trabajado con empresas grandes y pymes, desarrollando proyectos a medida. Contamos con prensa offset, impresión digital y corte láser para materiales especiales.</p>
+    </section>
+
+    <section class="portfolio">
+      <h3>Catálogo de trabajos realizados</h3>
+      <div class="gallery">
+        <!-- placeholder cards -->
+        <article class="card">
+          <div class="img-placeholder">Cartel - Evento</div>
+          <h4>Cartel publicitario</h4>
+          <p>Cartel en PVC 3mm, impresión full color y laminado.</p>
+        </article>
+
+        <article class="card">
+          <div class="img-placeholder">Packaging</div>
+          <h4>Packaging premium</h4>
+          <p>Packaging para producto gourmet con stamping y barniz UV selectivo.</p>
+        </article>
+
+        <article class="card">
+          <div class="img-placeholder">Flyers</div>
+          <h4>Flyers y folletos</h4>
+          <p>Producción en offset con papel couché 150gr, troquel y plegado.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Imprenta Azul</strong>
+        <p>Av. Ejemplo 123, Córdoba, Argentina</p>
+        <p>Email: contacto@imprentaazul.com | Tel: +54 9 351 000-0000</p>
+      </div>
+      <div class="footer-right">
+        <p>© <span id="year"></span> Imprenta Azul. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="cart-modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-modal" id="close-cart">×</button>
+      <h3>Carrito</h3>
+      <div id="cart-items"></div>
+      <div class="cart-total">Total: $<span id="cart-total">0</span></div>
+      <div class="cart-actions">
+        <button id="clear-cart">Vaciar carrito</button>
+        <button id="checkout">Finalizar compra</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
